@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>DŨNG LÊ - Bảo trì hệ thống</title>
+  <link rel="stylesheet" href="trangchu.css">
+  <link rel="stylesheet" href="TOTO.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Thanh thông báo trên cùng -->
+  <div class="top-bar">
+    🔔 GIAO HÀNG NỘI THÀNH 3H. LẮP ĐẶT ĐÚNG CHUẨN. GIÁ TỐT
+  </div>
+
+  <!-- Header -->
+  <div class="header">
+    <div class="logo">DŨNG LÊ</div>
+    <div class="search-box">
+      <input type="text" placeholder="Tìm kiếm">
+      <button>🔍</button>
+    </div>
+    <!-- Tài khoản -->
+    <div class="dropdown account">
+      <button class="dropbtn">👤 Tài khoản</button>
+      <div class="dropdown-content">
+        <a href="dangki.html">Đăng ký</a>
+        <a href="dangnhap.html">Đăng nhập</a>
+      </div>
+    </div>
+    <!-- Giỏ hàng -->
+<a href="Giohang.html" class="cart-link">🛒 Giỏ hàng (0)</a>
+
+  </div>
+
+
+  <!-- Navbar -->
+  <div class="navbar">
+    <!-- Menu Danh mục -->
+    <div class="dropdown menu">
+      <button class="dropbtn">☰ Danh mục sản phẩm</button>
+      <div class="dropdown-content">
+        <!-- 1. Thương hiệu -->
+        <div class="submenu">
+          <a href="#"><b>Thương hiệu</b><br><span>Các thương hiệu nổi bật</span></a>
+          <div class="submenu-content">
+            <a href="TOTO.html">TOTO</a>
+            <a href="INAX.html">INAX</a>
+            <a href="CAESAR.html">Caesar</a>
+            <a href="AMERICAN STANDARD.html">American Standard</a>
+            <a href="KOHLER.HTML">Kohler</a>
+            <a href="GROHE.html">Grohe</a>
+          </div>
+        </div>
+        <!-- 2. Thiết bị vệ sinh -->
+        <div class="submenu">
+          <a href="#"><b>Thiết bị vệ sinh</b><br><span>Bàn cầu, Lavabo, Vòi...</span></a>
+          <div class="submenu-content">
+            <a href="#">Bàn cầu</a>
+            <a href="#">Lavabo</a>
+            <a href="#">Sen tắm</a>
+            <a href="#">Vòi chậu</a>
+            <a href="#">Bồn tắm</a>
+            <a href="#">Phụ kiện phòng tắm</a>
+          </div>
+        </div>
+        <!-- 3. Thiết bị bếp -->
+        <div class="submenu">
+          <a href="#"><b>Thiết bị bếp</b><br><span>Bếp điện, máy hút mùi...</span></a>
+          <div class="submenu-content">
+            <a href="#">Bếp điện từ</a>
+            <a href="#">Bếp gas</a>
+            <a href="#">Máy hút mùi</a>
+            <a href="#">Chậu rửa bát</a>
+            <a href="#">Vòi rửa bát</a>
+            <a href="#">Máy lọc nước</a>
+          </div>
+        </div>
+        <!-- 4. Vật liệu nước -->
+        <div class="submenu">
+          <a href="#"><b>Vật liệu nước</b><br><span>Bồn nước, pin mặt trời...</span></a>
+          <div class="submenu-content">
+            <a href="#">Bồn nước inox</a>
+            <a href="#">Bồn nhựa</a>
+            <a href="#">Máy nước nóng NLMT</a>
+            <a href="#">Máy bơm nước</a>
+            <a href="#">Ống nước</a>
+            <a href="#">Van - phụ kiện</a>
+          </div>
+        </div>
+        <!-- 5. Thiết bị khóa cửa -->
+        <div class="submenu">
+          <a href="#"><b>Thiết bị khóa cửa</b><br><span>Khóa điện tử, ổ khóa...</span></a>
+          <div class="submenu-content">
+            <a href="#">Khóa điện tử</a>
+            <a href="#">Khóa vân tay</a>
+            <a href="#">Khóa cơ</a>
+            <a href="#">Khóa cửa kính</a>
+            <a href="#">Ổ khóa rời</a>
+          </div>
+        </div>
+        <!-- 6. Thiết bị điện -->
+        <div class="submenu">
+          <a href="#"><b>Thiết bị điện</b><br><span>Công tắc, đèn led...</span></a>
+          <div class="submenu-content">
+            <a href="#">Công tắc - Ổ cắm</a>
+            <a href="#">Đèn LED</a>
+            <a href="#">Đèn trang trí</a>
+            <a href="#">Ống luồn dây</a>
+            <a href="#">Quạt điện</a>
+            <a href="#">Thiết bị chống sét</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Menu ngang -->
+    <div class="nav-links">
+      <a href="#">GIỚI THIỆU</a>
+      <a href="#">HỆ THỐNG SHOWROOM</a>
+      <a href="#">CATALOG</a>
+    </div>
+    <!-- Hotline -->
+    <div class="hotline">
+      📞 HOTLINE: <span>09389314697 - 02223333333</span>
+    </div>
+  </div>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 20px;
+      background: #f5f5f5;
+    }
+    .cart {
+      position: relative;
+    }
+    .cart a {
+      color: #333;
+      font-size: 20px;
+      text-decoration: none;
+    }
+    .cart-count {
+      position: absolute;
+      top: -8px;
+      right: -10px;
+      background: red;
+      color: #fff;
+      font-size: 12px;
+      padding: 2px 6px;
+      border-radius: 50%;
+    }
+    .container {
+      display: flex;
+      padding: 20px;
+    }
+    .product-images {
+      flex: 1;
+      text-align: center;
+    }
+    .product-images img {
+      width: 80%;
+      border: 1px solid #ddd;
+      border-radius: 5px;
+    }
+    .product-detail {
+      flex: 1;
+      padding: 20px;
+    }
+    .product-detail h1 {
+      font-size: 22px;
+      margin: 0 0 10px;
+    }
+    .price-box {
+      margin: 10px 0;
+      font-size: 18px;
+    }
+    .old-price {
+      text-decoration: line-through;
+      color: #777;
+      margin-right: 8px;
+    }
+    .new-price {
+      color: #e60000;
+      font-weight: bold;
+      font-size: 22px;
+    }
+    .discount {
+      background: orange;
+      color: #fff;
+      font-size: 13px;
+      padding: 2px 6px;
+      border-radius: 4px;
+      margin-left: 5px;
+    }
+    .save {
+      background: #e6ffe6;
+      border: 1px solid #00a000;
+      padding: 5px;
+      margin: 10px 0;
+      font-size: 14px;
+      color: #008000;
+      border-radius: 5px;
+    }
+    .actions {
+      margin-top: 15px;
+    }
+    .btn-buy, .btn-cart {
+      padding: 10px 15px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    .btn-buy {
+      background: #ff6600;
+      color: #fff;
+      margin-right: 10px;
+    }
+    .btn-cart {
+      background: #333;
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="cart">
+    <a href="#">
+      <i class="fas fa-shopping-cart"></i>
+      <span class="cart-count">0</span>
+    </a>
+  </div>
+</header>
+
+<div class="container">
+  <!-- Hình ảnh sản phẩm -->
+  <div class="product-images">
+    <img src="ảnh btl mã nguồn mở/bon-cautoto.png" alt="Bồn Cầu TOTO">
+  </div>
+
+  <!-- Thông tin sản phẩm -->
+  <div class="product-detail">
+    <h1>Bồn Cầu TOTO MS885DT8 Một Khối Nắp TC600VS</h1>
+    <p class="code">Mã sản phẩm: <b>MS885DT8</b></p>
+    <p class="status">Tình trạng: <span style="color:green">Còn hàng</span></p>
+    
+    <div class="price-box">
+      <span class="old-price">11.733.000 ₫</span>
+      <span class="new-price">9.620.000 ₫</span>
+      <span class="discount">-18%</span>
+    </div>
+    <div class="save">Giảm thêm: <b>1.700.000 ₫</b></div>
+
+    <label>Số lượng:
+      <input type="number" id="qty" value="1" min="1" style="width:50px;">
+    </label>
+
+    <div class="actions">
+      <button class="btn-buy">Đặt hàng</button>
+      <button class="btn-cart">Thêm vào giỏ</button>
+    </div>
+  </div>
+</div>
+
+<script>
+  let cart = JSON.parse(localStorage.getItem("cart")) || [];
+  document.querySelector(".cart-count").textContent = cart.reduce((a,c)=>a+c.qty,0);
+
+  document.querySelector(".btn-cart").addEventListener("click", () => {
+    let product = {
+      name: "Bồn Cầu TOTO MS885DT8 Một Khối Nắp TC600VS",
+      price: 9620000,
+      qty: parseInt(document.getElementById("qty").value),
+      img: "https://tdm.vn/images/product/bctoto.png"
+    };
+
+    let found = cart.find(item => item.name === product.name);
+    if(found){
+      found.qty += product.qty;
+    } else {
+      cart.push(product);
+    }
+
+    localStorage.setItem("cart", JSON.stringify(cart));
+    document.querySelector(".cart-count").textContent = cart.reduce((a,c)=>a+c.qty,0);
+
+    alert("Đã thêm vào giỏ hàng!");
+  });
+
+  document.querySelector(".btn-buy").addEventListener("click", () => {
+    alert("Chuyển đến trang giỏ hàng...");
+    window.location.href = "Giohang.html";
+  });
+</script>
+
+</body>
+</html>
